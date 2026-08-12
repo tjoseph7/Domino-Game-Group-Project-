@@ -1,0 +1,7 @@
+Host runs python server.py – it will show waiting messages.
+
+Each player runs python client.py, enters the host’s IP and their name.
+
+Players can join one by one. After the second player joins, a 10‑second countdown begins; others can join during that time.
+
+Once the timer ends or 4 players are connected, the game starts with the appropriate number of players.
